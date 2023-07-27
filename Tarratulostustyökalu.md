@@ -38,9 +38,9 @@ _Uusi kenttä_ -valikosta voit tehdä seuraavat valinnat:
 10. items.cn_source => Luokitusjärjestelmä koodina
 11. items.cn_sort => Luokka ja pääsana
 12. items.enumchron => Kausijulkaisun numerointi
-13. items.signumYKL => YKL code from itemcallnumber
-14. items.signumLoc => Location from itemcallnumber
-15. items.signumHeading => Main heading from itemcallnumber
+13. items.signumYKL => Poimii itemcallnumber-kentästä luokan
+14. items.signumLoc => Poimii itemcallnumber-kentästä hyllypaikan
+15. items.signumHeading => Poimii itemcallnumber-kentästä pääsanan
 16. biblio-taulun kaikki kentät
 17. biblioitems-taulun kaikki kentät
 18. marc.title => 245$a && 245$b && 245$p && 245$n || 111$a || 130$a
@@ -66,6 +66,8 @@ Kentän leveydellä voi määrittää tekstille maksimileveyden, jonka jälkeen 
 
 Poista-napista voit poistaa jo määritetyn kentän tarrapohjalta.
 
+Muutokset tallennetaan _Päivitä_-napilla.
+
 ### Signum-tarra
 
 Jos haluat lisätä tarralle myös signum-tarran, valtise _Lisää signum_.
@@ -74,9 +76,20 @@ Sen jälkeen myös signum-tarralle määritetään tarran koko ja marginaalit ku
 
 Signum kentät -osiossa määritetään, mitkä kentät signum-tarralle tulostuu. Valikossa on valittavana samat vaihtoehdot kuin Tarran kentät -osiossa. Signumia varten on kolme erityiskenttää:
 
-items.signumYKL => poimii itemcallnumber-kentästä ensimmäisen välilyönnin jälkeisen osion
-items.signumLoc => poimii itemcallnumber-kentästä ensimmäisen osion
-items.signumHeading => poimii itemcallnumber-kentästä toisen välilyönnin jälkeisen osion
+items.signumYKL => poimii itemcallnumber-kentästä luokan
+items.signumLoc => poimii itemcallnumber-kentästä hyllypaikan
+items.signumHeading => poimii itemcallnumber-kentästä pääsanan
+
+Signum-tarrojen kenttien sijainti, koko, kirjasin yms. määritykset tehdään samalla tavalla kuin tarran kentille.
+
+### Tulosta testi
+
+Voit testata, miltä tarra näyttää valitsemalla yläpalkista _Tulosta testi_.
+![tarratulostus4](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/64ffc638-eaa0-46ed-b0b8-f59a1a16c0eb)
+
+Jo esikatselusta näkee pitkälle, miltä tarra näyttää, mutta _Tulosta_-napilla saa muodostettu pdf-tiedoston, jonka voi sitten tulostaa haluamalleen tulostimelle.
+![tarratulostus5](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/47520fef-ba93-4fda-9c84-cbfbc9b79cc1)
+
 
 
 ![Screenshot4](assets/img/Screenshot2022-04-05at12-07-20.png)
