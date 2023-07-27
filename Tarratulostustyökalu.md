@@ -17,7 +17,12 @@ Anna uudelle pohjalle nimi ja määritä koko ja marginaalit.
 
 ![tarratulostus1](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/004567c2-70d7-4d43-aacb-fd60d47d02d4)
 
+### Tarran kentät
+
 Määrittele _Tarran kentät_ -osiossa tarralle tulevat elementit ja niiden sijainti tarralla.
+
+
+![tarratulostus2](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/ba2062d8-6ccc-4535-ab6b-6a87a8d485c3)
 
 _Uusi kenttä_ -valikosta voit tehdä seuraavat valinnat:
 
@@ -48,6 +53,9 @@ _Uusi kenttä_ -valikosta voit tehdä seuraavat valinnat:
 
 Voit määrittää tekstin sijainnin Ylhäältä, Alhaalta, Vasemmalta ja Oikealta. Kokeile eri vaihtoehtoja saavuttaaksesi sopivan aseman tekstille.
 
+
+![tarratulostus3](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/1669a497-0a1f-4d1a-8d95-1a5e14a2bbd8)
+
 Voit myös valita tekstille kirjasimen, paksuuden, koon sekä rivityksen.
 
 Kentän korkeudella voi määrittää xxx
@@ -55,6 +63,20 @@ Kentän korkeudella voi määrittää xxx
 Ylivuodon näkyvyys xxx
 
 Kentän leveydellä voi määrittää tekstille maksimileveyden, jonka jälkeen teksti katkaistaan.
+
+Poista-napista voit poistaa jo määritetyn kentän tarrapohjalta.
+
+### Signum-tarra
+
+Jos haluat lisätä tarralle myös signum-tarran, valtise _Lisää signum_.
+
+Sen jälkeen myös signum-tarralle määritetään tarran koko ja marginaalit kuten yllä tarroille.
+
+Signum kentät -osiossa määritetään, mitkä kentät signum-tarralle tulostuu. Valikossa on valittavana samat vaihtoehdot kuin Tarran kentät -osiossa. Signumia varten on kolme erityiskenttää:
+
+items.signumYKL => poimii itemcallnumber-kentästä ensimmäisen välilyönnin jälkeisen osion
+items.signumLoc => poimii itemcallnumber-kentästä ensimmäisen osion
+items.signumHeading => poimii itemcallnumber-kentästä toisen välilyönnin jälkeisen osion
 
 
 ![Screenshot4](assets/img/Screenshot2022-04-05at12-07-20.png)
