@@ -92,10 +92,10 @@ Jo esikatselusta näkee pitkälle, miltä tarra näyttää, mutta _Tulosta_-napi
 
 _Ylämarginaalia_ ja _vasenta marginaalia_ voi säätää vielä esikatselussa. Ne vaikuttavat vain esikatseluun ja luotavaan pdf-tiedostoon. Näillä tarrojen tulostaja voi tehdä pientä hienosäätöä tarvittaessa.
 
-### 2. Olemassa olevien tarrapohjien muokkaus
+### 1.3 Olemassa olevien tarrapohjien muokkaus
 
 Olemassa olevia tarrapohjia voi muokata valitsemalla haluamansa tarrapohja ja sieltä sitten tarvittava kenttä. Muutokset tallennetaan _Päivitä_napilla.
 
-### 3. Tarrapohjan poistaminen
+### 1.4 Tarrapohjan poistaminen
 
 Tarrapohjia voi myös poistaa. Se onnistuu, kun valitsee ensin pohjan ja valitsee sitten yläpalkista _Poista_.
