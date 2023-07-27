@@ -4,7 +4,7 @@
 
 Tarratulostusyökalussa on käytettävissä erilaisia lomakepohjia kuten A4-arkki ja tarrarulla. Nämä määritetään paikassa x.
 
-### 1.2 Tarrapohjat
+### 1.2 Tarrapohjien luonti
 
 Kun lomakepohjat on määritetty, pystyy työkalun ylläpidossa luomaan tarrapohjia. Mene Ylläpito -> Liitännäiset -> Tarratulostustyökalu -> Toiminnot -> Määrittely
 
@@ -17,7 +17,7 @@ Anna uudelle pohjalle nimi ja määritä koko ja marginaalit.
 
 ![tarratulostus1](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/004567c2-70d7-4d43-aacb-fd60d47d02d4)
 
-### Tarran kentät
+#### 1.2.1 Tarran kentät
 
 Määrittele _Tarran kentät_ -osiossa tarralle tulevat elementit ja niiden sijainti tarralla.
 
@@ -68,7 +68,7 @@ Poista-napista voit poistaa jo määritetyn kentän tarrapohjalta.
 
 Muutokset tallennetaan _Päivitä_-napilla.
 
-### Signum-tarra
+#### 1.2.2 Signum-tarra
 
 Jos haluat lisätä tarralle myös signum-tarran, valtise _Lisää signum_.
 
@@ -82,13 +82,23 @@ items.signumHeading => poimii itemcallnumber-kentästä pääsanan
 
 Signum-tarrojen kenttien sijainti, koko, kirjasin yms. määritykset tehdään samalla tavalla kuin tarran kentille.
 
-### Tulosta testi
+#### 1.2.3 Tulosta testi
 
 Voit testata, miltä tarra näyttää valitsemalla yläpalkista _Tulosta testi_.
 ![tarratulostus4](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/64ffc638-eaa0-46ed-b0b8-f59a1a16c0eb)
 
 Jo esikatselusta näkee pitkälle, miltä tarra näyttää, mutta _Tulosta_-napilla saa muodostettu pdf-tiedoston, jonka voi sitten tulostaa haluamalleen tulostimelle.
 ![tarratulostus5](https://github.com/KohaSuomi/koha-plugin-visual-label-tool/assets/33121325/47520fef-ba93-4fda-9c84-cbfbc9b79cc1)
+
+_Ylämarginaalia_ ja _vasenta marginaalia_ voi säätää vielä esikatselussa. Ne vaikuttavat vain esikatseluun ja luotavaan pdf-tiedostoon. Näillä tarrojen tulostaja voi tehdä pientä hienosäätöä tarvittaessa.
+
+### 2. Olemassa olevien tarrapohjien muokkaus
+
+Olemassa olevia tarrapohjia voi muokata valitsemalla haluamansa tarrapohja ja sieltä sitten tarvittava kenttä. Muutokset tallennetaan _Päivitä_napilla.
+
+### 3. Tarrapohjan poistaminen
+
+Tarrapohjia voi myös poistaa. Se onnistuu, kun valitsee ensin pohjan ja valitsee sitten yläpalkista _Poista_.
 
 
 
