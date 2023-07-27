@@ -99,20 +99,3 @@ Olemassa olevia tarrapohjia voi muokata valitsemalla haluamansa tarrapohja ja si
 ### 3. Tarrapohjan poistaminen
 
 Tarrapohjia voi myös poistaa. Se onnistuu, kun valitsee ensin pohjan ja valitsee sitten yläpalkista _Poista_.
-
-
-
-![Screenshot4](assets/img/Screenshot2022-04-05at12-07-20.png)
-
-4. Define signum and fields
-
-![Screenshot5](assets/img/Screenshot2022-04-05at12-07-03.png)
-
-5. The fields will appear to label preview and when the postion is changed the field will move on the preview.
-
-![Screenshot6](assets/img/Screenshot2022-04-05at12-06-32.png)
-
-6. Print a test label sheet. The configurations have to be saved to get the newest changes. You can modify top and left margins of the print from topbar, those apply only in the printing view.
-   For the test sheet the plugin fetches the first item from the database and fills fields.
-
-![Screenshot6](assets/img/Screenshot2022-04-22at11-49-56.png)
