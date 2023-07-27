@@ -29,36 +29,33 @@ _Uusi kenttä_ -valikosta voit tehdä seuraavat valinnat:
 6. items.permanent_location => Nidetaulusta permanent_location-kentän tieto
 7. items.subloc => Hyllytarkenteen kuvaus eli nimi selkokielisenä
 8. items.sub_location => Hyllytarkenteen tunnus items-taulusta
-5. items.signumYKL => YKL code from itemcallnumber
-6. items.signumLoc => Location from itemcallnumber
-7. items.signumHeading => Main heading from itemcallnumber
-8. marc.title => 245$a && 245$b && 245$p && 245$n || 111$a || 130$a
-9. marc.author => (942$i || 100$a) && (100$c || 110$a || 111$a)
-10. marc.unititle => 130$a && 130$l
-11. marc.description => 300$a && 300$e && 347$b
-12. marc.publication => 260$c || 264$c
-13. marc.volume => 262$a || 049$a
-14. custom-kentällä pystyt lisäämään minkä tahansa haluamasi MARC-kentän ja yhdistelemään niitä AND/OR-ehdoilla käyttäen &&/|| -merkkejä.
+9. items.ccode => Kokoelmakoodi koodina
+10. items.cn_source => Luokitusjärjestelmä koodina
+11. items.cn_sort => Luokka ja pääsana
+12. items.enumchron => Kausijulkaisun numerointi
+13. items.signumYKL => YKL code from itemcallnumber
+14. items.signumLoc => Location from itemcallnumber
+15. items.signumHeading => Main heading from itemcallnumber
+16. biblio-taulun kaikki kentät
+17. biblioitems-taulun kaikki kentät
+18. marc.title => 245$a && 245$b && 245$p && 245$n || 111$a || 130$a
+19. marc.author => (942$i || 100$a) && (100$c || 110$a || 111$a)
+20. marc.unititle => 130$a && 130$l
+21. marc.description => 300$a && 300$e && 347$b
+22. marc.publication => 260$c || 264$c
+23. marc.volume => 262$a || 049$a
+24. custom-kentällä pystyt lisäämään minkä tahansa haluamasi MARC-kentän ja yhdistelemään niitä AND/OR-ehdoilla käyttäen &&/|| -merkkejä. Lisää haluamasi kentät Nimi-kenttään muodossa _245$a && 245$b && 245$p && 245$n || 111$a || 130$a_
 
-3. Define label's fields on fields tab.
-   You can choose from the list or create a custom field where you can add fields with subfields.
-   The custom fields can be combined with AND/OR (&&/||)
+Voit määrittää tekstin sijainnin Ylhäältä, Alhaalta, Vasemmalta ja Oikealta. Kokeile eri vaihtoehtoja saavuttaaksesi sopivan aseman tekstille.
 
-   Predefined fields that are not in the tables:
+Voit myös valita tekstille kirjasimen, paksuuden, koon sekä rivityksen.
 
-   1. items.barcode => Readable barcode
-   2. items.barcodevalue => Only numbers
-   3. items.branchname => Homebranch's description in branches table
-   4. items.location => LOC description from authorised values
-   5. items.signumYKL => YKL code from itemcallnumber
-   6. items.signumLoc => Location from itemcallnumber
-   7. items.signumHeading => Main heading from itemcallnumber
-   8. marc.title => 245$a && 245$b && 245$p && 245$n || 111$a || 130$a
-   9. marc.author => (942$i || 100$a) && (100$c || 110$a || 111$a)
-   10. marc.unititle => 130$a && 130$l
-   11. marc.description => 300$a && 300$e && 347$b
-   12. marc.publication => 260$c || 264$c
-   13. marc.volume => 262$a || 049$a
+Kentän korkeudella voi määrittää xxx
+
+Ylivuodon näkyvyys xxx
+
+Kentän leveydellä voi määrittää tekstille maksimileveyden, jonka jälkeen teksti katkaistaan.
+
 
 ![Screenshot4](assets/img/Screenshot2022-04-05at12-07-20.png)
 
