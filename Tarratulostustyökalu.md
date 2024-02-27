@@ -35,21 +35,22 @@ _Uusi kenttä_ -valikosta voit tehdä seuraavat valinnat:
 7. items.subloc => Hyllytarkenteen kuvaus eli nimi selkokielisenä
 8. items.sub_location => Hyllytarkenteen tunnus items-taulusta
 9. items.ccode => Kokoelmakoodi koodina
-10. items.cn_source => Luokitusjärjestelmä koodina
-11. items.cn_sort => Luokka ja pääsana
-12. items.enumchron => Kausijulkaisun numerointi
-13. items.signumYKL => Poimii itemcallnumber-kentästä luokan
-14. items.signumLoc => Poimii itemcallnumber-kentästä hyllypaikan
-15. items.signumHeading => Poimii itemcallnumber-kentästä pääsanan
-16. biblio-taulun kaikki kentät
-17. biblioitems-taulun kaikki kentät
-18. marc.title => 245$a && 245$b && 245$p && 245$n || 111$a || 130$a
-19. marc.author => (942$i || 100$a) && (100$c || 110$a || 111$a)
-20. marc.unititle => 130$a && 130$l
-21. marc.description => 300$a && 300$e && 347$b
-22. marc.publication => 260$c || 264$c
-23. marc.volume => 262$a || 049$a
-24. custom-kentällä pystyt lisäämään minkä tahansa haluamasi MARC-kentän ja yhdistelemään niitä AND/OR-ehdoilla käyttäen &&/|| -merkkejä. Lisää haluamasi kentät Nimi-kenttään muodossa _245$a && 245$b && 245$p && 245$n || 111$a || 130$a_
+10. items.collection => Kokoelmakoodi selkokielisenä
+11. items.cn_source => Luokitusjärjestelmä koodina
+12. items.cn_sort => Luokka ja pääsana
+13. items.enumchron => Kausijulkaisun numerointi
+14. items.signumYKL => Poimii itemcallnumber-kentästä luokan
+15. items.signumLoc => Poimii itemcallnumber-kentästä hyllypaikan
+16. items.signumHeading => Poimii itemcallnumber-kentästä pääsanan
+17. biblio-taulun kaikki kentät
+18. biblioitems-taulun kaikki kentät
+19. marc.title => 245$a && 245$b && 245$p && 245$n || 111$a || 130$a
+20. marc.author => (942$i || 100$a) && (100$c || 110$a || 111$a)
+21. marc.unititle => 130$a && 130$l
+22. marc.description => 300$a && 300$e && 347$b
+23. marc.publication => 260$c || 264$c
+24. marc.volume => 262$a || 049$a
+25. custom-kentällä pystyt lisäämään minkä tahansa haluamasi MARC-kentän ja yhdistelemään niitä AND/OR-ehdoilla käyttäen &&/|| -merkkejä. Lisää haluamasi kentät Nimi-kenttään muodossa _245$a && 245$b && 245$p && 245$n || 111$a || 130$a_
 
 Voit määrittää tekstin sijainnin Ylhäältä, Alhaalta, Vasemmalta ja Oikealta. Kokeile eri vaihtoehtoja saavuttaaksesi sopivan aseman tekstille.
 
