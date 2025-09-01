@@ -100,3 +100,14 @@ Olemassa olevia tarrapohjia voi muokata valitsemalla haluamansa tarrapohja ja si
 ### 1.4 Tarrapohjan poistaminen
 
 Tarrapohjia voi myös poistaa. Se onnistuu, kun valitsee ensin pohjan ja valitsee sitten yläpalkista _Poista_.
+
+### 1.5 Tarrapohjan kopiointi
+
+Tarrapohjan voi kopioida viemällä se JSON-muotoon ja tuomalla se joko samaan tietokantaan tai toiseen tietokantaan. Esimerkiksi testikannasta voi kopioida tarrapohjan tuotantokantaan.
+
+Tarrapohjan voi viedä, kun valitsee ensin halutun tarrapohjan ja valitsee sitten _Vie_. Tietokoneelle tallentuu .json-muotoinen tiedosto.
+<img width="719" height="74" alt="kuva" src="https://github.com/user-attachments/assets/9e0025e9-dac3-4d53-adbb-722c80ce1c25" />
+
+Luo sitten haluamaasi tietokantaan uusi tarrapohja, jonka lomakepohja vastaa vietyä tarrapohjaa (esim. A4/14). Valitse _Tuo_ ja sitten koneelta .json-muotoinen tiedosto. Tarrapohjan tiedot tuodaan juuri lisättyyn tarrapohjaan.
+
+Muista nimetä tarrapohja uusiksi, tee tarvittavat muut muutokset ja tallenna tarrapohja.
