@@ -109,6 +109,6 @@ Tarrapohjan voi viedä, kun valitsee ensin halutun tarrapohjan ja valitsee sitte
 
 <img width="719" height="74" alt="kuva" src="https://github.com/user-attachments/assets/9e0025e9-dac3-4d53-adbb-722c80ce1c25" />
 
-Luo sitten haluamaasi tietokantaan uusi tarrapohja, jonka lomakepohja vastaa vietyä tarrapohjaa (esim. A4/14). Valitse _Tuo_ ja sitten koneelta .json-muotoinen tiedosto. Tarrapohjan tiedot tuodaan juuri lisättyyn tarrapohjaan.
+Luo sitten haluamaasi tietokantaan uusi tarrapohja, jonka lomakepohja vastaa vietyä (tai haluamaasi) tarrapohjaa (esim. A4/14). Valitse _Tuo_ ja sitten koneelta .json-muotoinen tiedosto. Tarrapohjan tiedot tuodaan juuri lisättyyn tarrapohjaan.
 
 Muista nimetä tarrapohja uusiksi, tee tarvittavat muut muutokset ja tallenna tarrapohja.
